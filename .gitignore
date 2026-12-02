@@ -1,186 +1,45 @@
-# ------------------------------------------
-# 1. ARQUIVOS TEMPORARIOS E DO SISTEMA
-# ------------------------------------------
+# Miscellaneous
 *.class
 *.log
+*.pyc
 *.swp
 .DS_Store
-Thumbs.db
 .atom/
-.history/
+.build/
+.buildlog/
+.history
 .svn/
 .swiftpm/
 migrate_working_dir/
 
-# ------------------------------------------
-# 2. FLUTTER / DART
-# ------------------------------------------
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
-.pub-cache/
-.pub/
-build/
-coverage/
-
-# Documentacao gerada
-**/doc/api/
-**/ios/Flutter/.last_build_id
-
-# Arquivos JavaScript gerados pelo Dart
-*.dart.js
-*.info.json
-*.js_
-*.js.deps
-*.js.map
-
-# Arquivos de depuracao e simbolos
-app.*.symbols
-app.*.map.json
-
-# Builds Android
-/android/app/debug/
-/android/app/profile/
-/android/app/release/
-
-# ------------------------------------------
-# 3. PYTHON / FLASK
-# ------------------------------------------
-
-# Cache e arquivos compilados
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-
-# Ambientes virtuais
-.venv/
-venv/
-env/
-ENV/
-env.bak/
-venv.bak/
-__pypackages__/
-
-# Distribuicao e empacotamento
-.Python
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# PyInstaller
-*.manifest
-*.spec
-
-# Logs de instalacao
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Arquivos locais do Flask
-instance/
-.webassets-cache
-
-# ------------------------------------------
-# 4. TESTES E COBERTURA
-# ------------------------------------------
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache/
-nosetests.xml
-coverage.xml
-*.cover
-*.py,cover
-.hypothesis/
-.pytest_cache/
-cover/
-
-# ------------------------------------------
-# 5. IDE E EDITORES
-# ------------------------------------------
-
-# IntelliJ / Android Studio
+# IntelliJ related
 *.iml
 *.ipr
 *.iws
 .idea/
 
-# VS Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-*.code-workspace
-.ionide
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
 
-# ------------------------------------------
-# 6. ARQUIVOS SENSIVEIS
-# ------------------------------------------
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
 
-# Arquivos de ambiente com credenciais
-.env
-.env.*
-!.env.example
+# Symbolication related
+app.*.symbols
 
-# Certificados e chaves privadas
-*.pem
-*.key
+# Obfuscation related
+app.*.map.json
 
-# ------------------------------------------
-# 7. BANCOS DE DADOS LOCAIS
-# ------------------------------------------
-*.sqlite3
-*.sqlite3-journal
-db.sqlite3
-db.sqlite3-journal
-
-# ------------------------------------------
-# 8. OUTRAS FERRAMENTAS PYTHON
-# ------------------------------------------
-.scrapy/
-docs/_build/
-.pybuilder/
-target/
-.ipynb_checkpoints/
-profile_default/
-ipython_config.py
-
-.spyderproject
-.spyproject
-.ropeproject
-
-.mypy_cache/
-.dmypy.json
-dmypy.json
-.pyre/
-.pytype/
-cython_debug/
-
-# Arquivos gerados por Celery
-celerybeat-schedule
-celerybeat.pid
-
-# Arquivos de traducao
-*.mo
-*.pot
-
-# Arquivos especificos de desenvolvimento
-local_settings.py
-*.sage.py
-/site/
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
