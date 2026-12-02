@@ -1,0 +1,2 @@
+# Recomendações de boas práticas para o analisador do Dart.
+include: package:flutter_lints/flutter.yaml
